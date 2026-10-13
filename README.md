@@ -1,4 +1,4 @@
-# DevOps Journey
+# DevSecOps Journey
 
 This repository documents my journey to becoming a DevOps Engineer.
 
