@@ -1,6 +1,6 @@
 # DevSecOps Journey
 
-This repository documents my journey to becoming a DevOps Engineer.
+This repository documents my journey to becoming a DevSecOps Engineer.
 
 ## Topics
 
@@ -19,4 +19,4 @@ This repository documents my journey to becoming a DevOps Engineer.
 
 ## Goal
 
-To build practical DevOps skills through daily learning, hands-on labs, and real-world projects.
+To build practical DevSecOps skills through daily learning, hands-on labs, and real-world projects.
